@@ -1,6 +1,9 @@
 """Taste of Home: One Line, One Trick - make.fun bounty entry.
 
-Writes the single home recipe line to /output/entry.txt.
+Writes the single home recipe line to /output/entry.txt. The line is
+192 characters, inside the 1-200 character gate, and names one dish
+(Mom's banana bread) with one trick (browning the butter first).
+Pathlib keeps the write identical in the sandbox and locally.
 """
 
 from pathlib import Path
